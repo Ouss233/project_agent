@@ -1,0 +1,7 @@
+"what files are in the root?" -> get_files_info({'directory': '.'})
+"what files are in the pkg directory?" -> get_files_info({'directory': 'pkg'})
+
+"read the contents of main.py" -> get_file_content({'file_path': 'main.py'})
+"write 'hello' to main.txt" -> write_file({'file_path': 'main.txt', 'content': 'hello'})
+"run main.py" -> run_python_file({'file_path': 'main.py'})
+"list the contents of the pkg directory" -> get_files_info({'directory': 'pkg'})
